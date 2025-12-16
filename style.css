@@ -1,0 +1,375 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+html, body{
+    overflow-x: hidden;
+}
+
+body{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+
+}
+.header{
+    width:100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0,0,0,0.7)),url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1280,h_720,q_75,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw);
+    background-size:cover;
+    background-position: center;
+    padding:10px 5%;
+    position: relative;
+
+
+}
+nav{
+    display:flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 16px 8%;
+}
+nav div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo{
+    width:150px;
+    cursor: pointer;
+}
+nav button{
+    border: 0;
+    outline:0;
+    background-color: red;
+    color: white;
+    width:fit-content;
+    padding: 5px 30px;
+    border-radius: 4px;
+    font-size:1rem;
+    border-radius: 4px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.lang-btn{
+    color: white;
+    padding: 7px 10px;
+    display: flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid #f6f5f5;
+
+}
+.lang-btn :hover{
+    background-color: rgb(133, 9, 9);
+}
+.lang-btn i{
+    display:flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.header-content{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);    
+    text-align: center;
+    
+}
+.header-content h1{
+    font-size: clamp(28px, 5vw, 60px);
+    line-height: 1.2;
+}
+.header-content h3{
+    font-size: clamp(16px, 2.5vw, 22px);
+}
+.signup{
+    display: flex;
+    gap:10px;
+    flex-wrap:nowrap;
+    align-items: center;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+
+
+}
+
+.signup input{
+    flex: 1;
+    padding: 19px;
+    gap:10px;
+    color: white;
+    border: 1px solid #727171;
+    min-width:220px;
+    border-radius: 6px;
+    outline: 0;
+    background: transparent;
+}
+.signup input:focus{
+    border-color: rgb(238, 237, 237);
+}
+.signup button{
+    font-size:x-large;
+    padding: 16px;
+    min-width: 160px;
+    border-radius: 4px;
+    background-color: rgb(245, 7, 7);
+    color: white;
+    border-style: none;
+
+}
+.features{
+    padding: 50px 12%;
+    font-size: 22px;
+}
+.row{
+    display: flex;
+    width: 100%;
+    align-items:center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+
+
+}
+.text-col{
+    flex-basis: 50%;
+    margin-bottom: 20px;
+}
+.img-col{
+    flex-basis:50%;
+    margin-bottom: 20px;
+}
+.img-col img{
+    display: block;
+    width: 90%;
+    margin: auto;
+}
+.features h2{
+    font-size: 50px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.questions{
+    padding: 10px 12%;
+    text-align: center;
+    font-size: 18px;
+}
+.questions h2{
+    font-weight: 500;
+    font-size: 40px;
+}
+.list{
+    margin: 60px auto;
+    width: 100%;
+    max-width: 750px;
+}
+.list li{
+    list-style: none;
+    width: 100%;
+    padding: 5px;
+}
+
+.list li label{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    background:rgb(54, 53, 53);
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+}
+label::after{
+    content: '+';
+    font-size: 34px;
+    position:absolute;
+    right: 20px;
+    transition: transform 0.5s;
+}
+input[type="radio"]{
+    display: none;
+}
+.questions .content{
+    background: #2e2d2d;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s, padding 0.5s;
+}
+.questions input[type="radio"]:checked+ label+.content{
+    max-height: 600px;
+    padding: 30px 20px;
+}
+
+.questions input[type="radio"]:checked+ label::after{
+    transform: rotate(135deg);
+}
+.questions .signup{
+    max-width: 600px;
+    margin: 20px auto 60px;
+}
+
+.questions small{
+    font-size: 13px;
+}
+
+/* -------Footer----------- */
+.footer{
+    padding: 50px 15% 10px;
+    border-top: 6px solid #272626;
+    color: rgb(149, 147, 147)
+}
+.footer h2{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+.footer .col{
+    flex:1;
+}
+.footer .col a{
+    display: block;
+    text-decoration: none;
+    color: #a4a2a2;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.footer .row{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+}
+.footer .lang-btn{
+    color: rgb(225, 220, 220);
+    padding: 10px 20px;
+    border-radius: 3px;
+}
+.copyright{
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+/*-------------Media Queries----------*/
+
+@media (max-width: 600px){
+
+    .logo{
+        width: 100px;
+    }
+    nav{
+        padding: 10px 20px;
+    }
+    nav button{
+        padding:5px 10px;
+    }
+    nav .lang-btn{
+        padding: 4px 8px;
+
+    }
+    .header-content{
+        position: unset;
+        transform: none;
+        padding-top: 150px;
+    }
+    .header-content h1{
+        font-size: 30px;
+    }
+    .lang-text{
+        display: none;
+    }
+    .lang-btn{
+        padding: 6px 8px;
+        height:30px;
+    }
+    .signup button{
+    font-size: 12px;
+    
+    }
+    .text-col, .img-col{
+        flex-basis: 100%;
+
+    }
+    .features h2{
+        font-size: 30px;
+    }
+    .features p{
+        font-size: 15px;
+    }
+    .row:nth-child(2), .row:nth-child(4){
+        flex-direction: column-reverse;
+    }
+    .features .row{
+        padding: 10px 0;
+    }
+    .questions h2{
+        font-size: 14px;
+    }
+    .list .content{
+        font-size: 14px;
+    }
+    .list li label{
+        padding: 10px;
+        font-size: 14px;
+    }
+    label::after{
+        font-size: 22px;
+    }
+    .signup{
+    flex-direction: column;
+    }
+
+    .signup input{
+        width: 100%;
+    }
+    .footer{
+        text-align: left;;
+    }
+    .footer .row{
+        flex-direction: column;
+        align-items: flex-start;
+        gap:20px;
+    }
+    .footer .col{
+        text-align: left;
+    }
+
+
+}
+    
+
+/*-------------Media Queries-tablet----------*/
+
+@media (max-width:900px) and (min-width:600px){
+
+    .logo{
+        width: 120px;
+    }
+    .signup {
+        flex-direction: row;
+    }
+    .signup input{
+    flex:2;
+    }
+    .signup button{
+        flex: 1;
+        font-size: 1rem;
+        white-space:nowrap;
+    }
+    .features h2{
+        font-size: 35px;
+    }
+    .features p{
+        font-size: 20px;
+    }
+
+}
